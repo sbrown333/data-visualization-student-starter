@@ -11,6 +11,7 @@ import { Week10 } from './week-10/Week10';
 import { Week11 } from './week-11/Week11';
 import { Week12 } from './week-12/Week12';
 import { Week13 } from './week-13/Week13';
+import { Week14 } from './week-14/Week14';
 
 export interface Assignment {
   id: string;
@@ -78,6 +79,11 @@ export const assignments: Assignment[] = [
     id: '13',
     name: 'Week 13',
     component: Week13,
+  },
+  {
+    id: '14',
+    name: 'Week 14',
+    component: Week14,
   },
 ];
 

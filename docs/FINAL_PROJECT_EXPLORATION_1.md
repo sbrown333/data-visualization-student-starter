@@ -156,7 +156,39 @@ In Week 8 the state map and scatterplot were linked only by hovering over one st
 
 The preset "Higher exclusion, lower online use" selects 16 states, which are 5.9% unbanked (nation 4.2%) and 46.9% online (nation 49.7%). They hold 52% of all unbanked U.S. households.
 
-## Next Steps and Blockers
+## Week 11 / The Dashboard
 
-- **Expand the dataset further:** add the FDIC 2019 and 2021 surveys so the project can show change over time (the north star timeline), and find a cash-use source such as the Federal Reserve's payment-choice surveys.
-- **Blockers:** only one survey year, and no cash-use or home internet variables in the 2023 file. If a second year does not line up, the fallback is a deeper 2023 view by state, age, and income.
+**Live:** [Week 11](https://sbrown333.github.io/data-visualization-student-starter/?example=11)
+
+One page, one set of filters. Five menus (income, age, education, employment, home ownership) plus clicking states on the map filter every panel at once: summary tiles, a state map, dot plots with 95% ranges by group, and a heatmap of how banked households reach their account. Each panel is filtered by the other panels' choices but not its own, so it still shows the alternatives. I also recolored the whole dashboard: a muted crimson scale for "unbanked", a slate blue scale for access and payment measures, a slate and soft gray page, and a teal accent for picked items.
+
+## Week 12 / VizHub Side Experiment
+
+**Live:** [Week 12](https://sbrown333.github.io/data-visualization-student-starter/?example=12)
+
+I tried VizHub's AI workflows on the American Time Use Survey and built a dumbbell chart of how the average American day changed between 2003 and 2025.
+
+## Week 13 / Over Time, and Fixes From Testing
+
+**Live:** [Week 13](https://sbrown333.github.io/data-visualization-student-starter/?example=13)
+
+**Over time.** I added the FDIC multi-year household file (2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023; about 570,000 households) and boiled it down to one small file of weighted rates by group and year. A toggle above the map switches to a line chart with a measure picker (unbanked rate, mainly mobile app, mainly online banking, mainly teller or ATM, smartphone) and a compare picker (income, age, education, employment, home ownership, region, or states clicked on the map). Lines are labeled directly, the all-households line is dashed, and a line breaks where a survey skipped a year. The underbanked rate is left out because its definition changed.
+
+**User testing.** A tester outside the class found the legend dense, could not tell which states were highlighted, and thought empty heatmap cells were missing data. I added plain-language definitions, a clearer "How to read" guide, state labels and a "Picked" list, gray "too few" cells with an explanation, "Start here" buttons, and a headline sentence that updates with the filters. She also asked for hover tooltips, which the dashboard now has everywhere.
+
+## Week 14 / Final: How People Pay
+
+**Live:** [Week 14](https://sbrown333.github.io/data-visualization-student-starter/?example=14)
+
+**Cash use.** I found a cash source: the Federal Reserve Bank of Atlanta's Survey and Diary of Consumer Payment Choice for October 2025 (about 5,100 people who recorded their payments for three days). A third view, "How people pay (cash)", shows cash as a share of all payments by age, income and bank-account status with 95% ranges from resampling people, plus the national trend from 2015 to 2025. People without a bank account paid in cash for about 53% of their payments, against 13% for people with one. This is a different survey from the FDIC data, so the filters do not change it. I checked my weights against the published tables: my income groups match the published table exactly, and my overall cash share is 13.3% against the published 13.6%.
+
+**Feedback from classmates.** Max and Kai liked the filters and quick-start bar, and both saw a tooltip cut off near the bottom of a panel. Tooltips now stay inside the window.
+
+**Less text.** I collapsed the definitions behind a button, shortened the "How to read" guide and the notes under the charts, and moved the detail into "About the data". Heatmap rows now fill their panel.
+
+## What Was Left Out
+
+- The underbanked rate over time (definition changed between surveys).
+- A join between the FDIC and Federal Reserve data (different people and years).
+- Cash use by state (about 5,100 people is too few to split by state).
+

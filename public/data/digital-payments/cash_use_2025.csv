@@ -1,0 +1,14 @@
+dimension,group,share,lo,hi,people,payments
+Everyone,All consumers,13.3,12.47,14.2,5139,28686
+Age,18-24,7.54,4.46,11.16,145,637
+Age,25-34,9.12,7.48,11.03,611,3229
+Age,35-44,8.96,7.37,10.67,971,5423
+Age,45-54,10.76,8.81,12.74,888,5194
+Age,55-64,16.48,14.36,18.65,1045,5990
+Age,65+,20.81,18.89,22.54,1476,8200
+Household income,Under $25k,21.94,19.36,24.7,1090,4807
+Household income,$25k-$50k,20.52,17.43,23.87,663,3375
+Household income,$50k-$100k,14.2,12.59,16.0,1347,7557
+Household income,$100k+,8.76,7.84,9.7,1973,12688
+Bank account,Has a bank account,12.61,11.84,13.46,4988,28213
+Bank account,No bank account,53.03,42.93,64.27,150,469

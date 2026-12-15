@@ -1,0 +1,67 @@
+instrument,year,share
+Cash,2015,33.27
+Cash,2016,30.82
+Cash,2017,30.26
+Cash,2018,25.86
+Cash,2019,25.8
+Cash,2020,18.59
+Cash,2021,19.41
+Cash,2022,17.43
+Cash,2023,16.0
+Cash,2024,13.98
+Cash,2025,13.59
+Check,2015,5.97
+Check,2016,7.29
+Check,2017,6.2
+Check,2018,5.46
+Check,2019,4.72
+Check,2020,6.54
+Check,2021,4.32
+Check,2022,3.81
+Check,2023,2.7
+Check,2024,2.53
+Check,2025,2.12
+Payment cards,2015,50.04
+Payment cards,2016,47.87
+Payment cards,2017,49.69
+Payment cards,2018,53.68
+Payment cards,2019,56.11
+Payment cards,2020,57.26
+Payment cards,2021,59.75
+Payment cards,2022,62.53
+Payment cards,2023,64.77
+Payment cards,2024,65.96
+Payment cards,2025,67.02
+Debit,2015,29.49
+Debit,2016,27.09
+Debit,2017,26.49
+Debit,2018,28.07
+Debit,2019,30.51
+Debit,2020,28.15
+Debit,2021,29.27
+Debit,2022,29.16
+Debit,2023,29.76
+Debit,2024,29.57
+Debit,2025,31.01
+Credit or charge,2015,18.26
+Credit or charge,2016,18.18
+Credit or charge,2017,21.36
+Credit or charge,2018,23.14
+Credit or charge,2019,23.87
+Credit or charge,2020,26.92
+Credit or charge,2021,28.34
+Credit or charge,2022,31.27
+Credit or charge,2023,32.44
+Credit or charge,2024,34.5
+Credit or charge,2025,34.1
+Electronic payments,2015,8.16
+Electronic payments,2016,9.54
+Electronic payments,2017,9.31
+Electronic payments,2018,10.9
+Electronic payments,2019,10.53
+Electronic payments,2020,12.14
+Electronic payments,2021,12.87
+Electronic payments,2022,12.56
+Electronic payments,2023,12.52
+Electronic payments,2024,13.46
+Electronic payments,2025,13.1

@@ -23,18 +23,21 @@ export function Tip({
 }) {
   const [tip, setTip] = useState<Tip | null>(null);
   const show: ShowTip = (e, head, lines) => {
-    const wrap = (e.currentTarget as Element).closest('[data-tipwrap]');
-    if (!wrap) return;
-    const rect = wrap.getBoundingClientRect();
-    setTip({ x: e.clientX - rect.left, y: e.clientY - rect.top, head, lines });
+    // Viewport coordinates: the tooltip is drawn with position: fixed, so a panel's overflow-hidden can't cut it off.
+    setTip({ x: e.clientX, y: e.clientY, head, lines });
   };
   return (
     <div data-tipwrap className={`relative ${className}`}>
       {children(show, () => setTip(null))}
       {tip && (
         <div
-          className="absolute pointer-events-none text-white text-xs rounded-lg px-3 py-2 shadow-lg z-30"
-          style={{ left: tip.x + 14, top: tip.y + 10, background: '#37424f' }}
+          className="fixed pointer-events-none text-white text-xs rounded-lg px-3 py-2 shadow-lg z-50 w-max max-w-[260px]"
+          style={{
+            // Below and right of the pointer by default; flip above or left near the window edges.
+            ...(tip.x > window.innerWidth - 280 ? { right: window.innerWidth - tip.x + 14 } : { left: tip.x + 14 }),
+            ...(tip.y > window.innerHeight - 130 ? { bottom: window.innerHeight - tip.y + 10 } : { top: tip.y + 10 }),
+            background: '#37424f',
+          }}
         >
           <div className="text-sm font-bold">{tip.head}</div>
           {tip.lines.map((l, k) => (
