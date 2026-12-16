@@ -3,7 +3,7 @@
 An interactive dashboard about who gets left out as American payments go digital. It combines the FDIC's National Survey of Unbanked and Underbanked Households (2009 to 2023) with a Federal Reserve survey of how people actually pay (2015 to 2025).
 
 **Live project:** [Final dashboard (Week 14)](https://sbrown333.github.io/data-visualization-student-starter/?example=14)
-**Video walkthrough:** [Watch on YouTube](https://youtu.be/W6L5Q8KGl1A)
+**Video walkthrough:** [Watch on YouTube](https://youtu.be/1sqwTA3AR0Q)
 **All weeks:** [sbrown333.github.io/data-visualization-student-starter](https://sbrown333.github.io/data-visualization-student-starter/)
 
 ![The final dashboard, filtered to households with income under $15k](docs/images/week-14-dashboard.png)
